@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <linearGradient id="ogCanvas" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="55%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#FEF3C7" />
+    </linearGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogCanvas)" />
+  <circle cx="1060" cy="110" r="220" fill="#FDE68A" fill-opacity="0.32" />
+  <circle cx="120" cy="560" r="190" fill="#FED7AA" fill-opacity="0.28" />
+  <g transform="translate(92 175)">
+    <rect width="220" height="220" rx="54" fill="url(#iconBg)" />
+    <g transform="scale(0.43)">
+      <g transform="rotate(8 326 218)">
+        <rect x="234" y="88" width="184" height="244" rx="22" fill="#FFFFFF" />
+        <ellipse cx="326" cy="126" rx="28" ry="13" stroke="#EF4444" stroke-width="6" fill="#FEE2E2" />
+        <rect x="262" y="162" width="128" height="14" rx="7" fill="#E2E8F0" />
+        <rect x="262" y="242" width="128" height="32" rx="10" fill="#FEF3C7" />
+      </g>
+      <path d="M98 308 C98 250, 138 228, 198 228 L254 228 C308 228, 344 262, 344 316 C344 374, 294 412, 222 412 L182 412 C130 412, 98 368, 98 308 Z" fill="#FFFFFF" />
+      <circle cx="192" cy="186" r="76" fill="#FFFFFF" />
+      <circle cx="212" cy="176" r="13" fill="#0F172A" />
+      <circle cx="216.5" cy="171.5" r="4.5" fill="#FFFFFF" />
+      <path d="M254 188 C294 188, 316 199, 316 213 C316 227, 294 236, 254 233 Z" fill="#F97316" />
+      <circle cx="386" cy="382" r="56" fill="#FFFFFF" />
+      <circle cx="386" cy="382" r="46" fill="#10B981" />
+      <path d="M364 382 L379 397 L410 366" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <text x="364" y="248" fill="#0F172A" font-family="-apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="68" font-weight="800">报销鸭 SlipDuck</text>
+  <text x="364" y="320" fill="#475569" font-family="-apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="500">100 张乱名发票，5 秒查重改名、出 Excel 与 A4 拼版</text>
+  <rect x="364" y="362" width="236" height="48" rx="24" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="2" />
+  <text x="394" y="394" fill="#047857" font-family="-apple-system, PingFang SC, sans-serif" font-size="22" font-weight="700">纯本地离线 · 0 上传</text>
+  <rect x="618" y="362" width="248" height="48" rx="24" fill="#FEF3C7" stroke="#FDE68A" stroke-width="2" />
+  <text x="646" y="394" fill="#B45309" font-family="-apple-system, PingFang SC, sans-serif" font-size="22" font-weight="700">Win &amp; Mac · 免费试用</text>
+</svg>
