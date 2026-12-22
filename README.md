@@ -8,7 +8,8 @@ Windows / macOS 纯本地电子发票整理桌面工具：**断网可用、免�
 
 - **官方产品主页**：[https://mark-shuai.github.io/slipduck/](https://mark-shuai.github.io/slipduck/)
 - **独立开发者**：榆木（[@Mark-shuai](https://github.com/Mark-shuai)）
-- **爱发电官方主页（Pro 买断激活码 / 赞助支持）**：[https://ifdian.net/a/slipduck](https://ifdian.net/a/slipduck)
+- **Pro 买断版离线激活码（面包多 · 付款即自动发码）**：[https://mbd.pub/o/bread/YZaZl5pxZw==](https://mbd.pub/o/bread/YZaZl5pxZw==)
+- **爱发电官方主页（赞助支持 / 备用）**：[https://ifdian.net/a/slipduck](https://ifdian.net/a/slipduck)
 - **安装包直链**：前往右侧 **[Releases 发布页](https://github.com/Mark-shuai/slipduck/releases/latest)** 下载对应系统安装包：
 - **国内高速网盘备用（免登录不限速，含 Win / Mac 全版本）**：[蓝奏云下载目录](https://wwazz.lanzouw.com/b01jtnb30d)（提取密码：`duck`）
 
